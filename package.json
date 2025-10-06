@@ -1,0 +1,27 @@
+{
+  "name": "harry-bcd",
+  "version": "1.0.0",
+  "description": "Inicio da integração de backend com banco de dados",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev" : "cls && nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GustavoAlvess/Harry-bcd.git"
+  },
+  "keywords": ["Node.js"],
+  "author": "Gustavo Alves",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/GustavoAlvess/Harry-bcd/issues"
+  },
+  "homepage": "https://github.com/GustavoAlvess/Harry-bcd#readme",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
